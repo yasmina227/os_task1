@@ -16,7 +16,8 @@ jobs:
           password: ${{ secrets.DOCKER_HUB_TOKEN }}
 
       - name: "building image"
-        run: docker build -t ${{ secrets.DOCKER_USERNAME }}/ostask1 .
+        run: |
+          docker build -t ${{ secrets.DOCKER_USERNAME }}/ostask1 .
 
       - name: "push to dockerhub"
         run: docker push ${{ secrets.DOCKER_USERNAME }}/ostask1
