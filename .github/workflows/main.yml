@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: "test"
-        run: echo ${{ secrets.DOCKER_USERNAME }} | "hello"
+        run: echo ${{ secrets.DOCKER_USERNAME }} | hello
     #   - name: "docker login"
     #     uses: docker/login-action@v3
     #     with:
